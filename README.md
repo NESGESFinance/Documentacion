@@ -119,7 +119,7 @@ Compendio de textos legales y de cumplimiento para su publicación en canales di
 ## Contacto Institucional
 
 - **Correo institucional:** info.nesgesfinance@gmail.com
-- **Alianzas:** info@nesgesfinance.org
+- **Alianzas:** info@nesgesfinance.si
 - **Ubicación:** Imbabura – Ibarra, Ecuador
 - **RUC:** 1091799299001
 
