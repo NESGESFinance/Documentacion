@@ -1,129 +1,124 @@
-# NESGESFinance Ecosystem — Documentación Institucional v3.1
+NESGESFinance Ecosystem
 
-**"Y a tu prójimo como a ti mismo"**
-**Tokenización con Propósito**
+Infraestructura Bitcoin (L1 / L2) para la Tokenización de Activos del Mundo Real (RWA) y Proyectos Productivos
 
----
 
-## Acerca de NESGESFinance
 
-NESGESFinance Ecosystem es una infraestructura tecnológica construida sobre Bitcoin (L1/L2) orientada a la coordinación, registro y trazabilidad de proyectos productivos, sociales y ambientales del mundo real (RWA — Real World Assets).
+"Tokenización con Propósito" — Conectar activos físicos y proyectos tangibles con la inmutabilidad, seguridad y descentralización de Bitcoin, bajo un marco de Coherencia Ontológica y Beneficio e Interés Colectivo (B.I.C.).
 
-Este repositorio consolida la documentación institucional oficial de la versión **v3.1**, la cual reemplaza y depura todo material previo, eliminando inconsistencias, referencias a proyectos específicos y afirmaciones no verificadas.
 
----
 
-## Entidades del Ecosistema
 
-| Entidad | Rol | Jurisdicción | Identificador |
-|---|---|---|---|
-| NESGESFinance Ecosystem S.A.S. BIC | Coordinador tecnológico (no propietario de activos) | Ecuador (Ibarra) | RUC 1091799299001 |
-| NESGESFinance Ecosystem S.A.S. LLC | SPV propietaria / emisora | New Mexico, EE.UU. | File #3168825 · EIN 0008086872 |
+1. Visión General y Tesis Arquitectónica
 
-**Asesoría Jurídica Institucional:** ABG. Byron Fabián Bedón R. (MAT. 10-2008-44)
-**Oficial de Cumplimiento:** Joan Santiago Ramírez Almeida 
+NESGESFinance Ecosystem es una iniciativa tecnológica y de estructuración orientada a tender un puente verificable entre la economía real (proyectos productivos, habitacionales, energéticos, sociales y ambientales) y la red principal de Bitcoin.
 
----
 
-## Activo de Utilidad: NGF•BTC•AM
+A diferencia de los modelos convencionales que concentran múltiples funciones ambiguas en un solo token o dependen de máquinas virtuales externas complejas, el ecosistema separa estructuralmente la utilidad y acceso de la representación documental de proyectos, respaldando cada iniciativa real mediante vehículos legales independientes (SPVs) y trazabilidad pública en cadena.
 
-| Campo | Valor |
-|---|---|
-| Nombre | NGF•BTC•AM |
-| Protocolo | Bitcoin Runes |
-| Rune ID | 923867:120 |
-| Rune Number | #208,645 |
-| Bloque de Inscripción | 923867 |
-| Suministro Total | 5,930,000,000 |
-| Divisibilidad | 0 (sin decimales) |
-| Minteable / Quemable | No |
 
-> **Declaración importante:** NGF•BTC•AM es un activo de utilidad técnica. No es un *security*, no representa acciones societarias, no otorga derechos económicos ni garantiza rendimiento o liquidez.
+Principios Rectores
 
-### Tokenomics v5.0
 
-| Asignación | Porcentaje |
-|---|---:|
-| Reserva Estratégica y Liquidez | 30% |
-| Proyectos Productivos | 25% |
-| Social y Ambiental | 15% |
-| Alianzas y Gobernanza | 10% |
-| Tesorería Operativa | 10% |
-| Comunidad / Staking | 5% |
-| Equipo y Asesores | 4% |
-| Gastos Operativos | 1% |
-| **Total** | **100%** |
+Coherencia Ontológica: Definir qué es cada activo y qué respaldo real posee antes de instrumentar su representación digital.
 
----
+Transparencia Verificable: Trazabilidad pública de transacciones, identificadores (TXID), suministros de Runes, inscripciones y documentación técnica.
 
-## Índice de Documentación v3.1
+Aislamiento de Riesgos: Separación jurídica, contable y operativa entre las entidades coordinadoras del ecosistema y los proyectos individuales (SPVs).
 
-Este repositorio agrupa los siguientes cinco entregables institucionales, coherentes entre sí y alineados a la directriz v3.1 (contenido 100% genérico, sin mención de proyectos específicos):
+Seguridad sobre Velocidad: Priorización de la resiliencia criptográfica de Bitcoin Layer 1 y el control no custodial de claves privadas.
 
-### 1. Whitepaper Institucional v3.1
-`NESGESFinance_Whitepaper_Institucional_v3_1.docx`
 
-Documento fundacional que describe la misión, visión, marco legal, arquitectura tecnológica (Bitcoin L1/L2, Runes, Taproot Assets, Lightning Network), el activo NGF•BTC•AM, la tokenomics v5.0, el proceso genérico de postulación de proyectos en 7 fases y el proceso genérico de participación comunitaria en 8 pasos.
 
-### 2. Especificación Técnica NGF•BTC•AM v3.1
-`NESGESFinance_Especificacion_Tecnica_NGF_BTC_AM_v3_1.docx`
+2. Arquitectura de Doble Activo y Capas Tecnológicas
 
-Detalla la identidad on-chain del activo (Rune #208,645, ID 923867:120), sus parámetros técnicos inmutables, la tokenomics v5.0 desglosada y los límites funcionales explícitos del token (qué es y qué no es).
+2.1. Modelo de Doble Activo
 
-### 3. Matriz de Alineación de GitHub Pages v3.1
-`NESGESFinance_Matriz_Alineacion_GitHub_Pages_v3_1.docx`
 
-Guía de auditoría para sanear las rutas del sitio web institucional (18 secciones), identificando contenido a corregir, eliminar o reclasificar (implementado / en desarrollo / planificado / no disponible), con el fin de alinear `NESGESFinance.app` y los sitios públicos con la narrativa v3.1.
+NGF•BTC•AM — Activo de Utilidad y Acceso (Protocolo Runes · Layer 1):
+Rune Number: #208,645
+Rune ID: 923867:120 (Bloque de inscripción: 923,867)
+Suministro Total: 5,930,000,000 (0 decimales · No mintable · No burnable)
+TXID de Referencia / Inscripción: 4c0b2416f3dd122025f89a62d7ff265fcee8d00e0fabd874669617cf85437c82
+Rol Funcional: Activo fungible de utilidad, acceso al ecosistema, coordinación técnica y participación ponderada/consultiva. No otorga derechos económicos sobre proyectos ni constituye un valor negociable (security).
 
-### 4. Pitch Deck Institucional v3.1
-`NESGESFinance_Pitch_Deck_Institucional_v3_1.docx`
+Ordinales de Proyecto — Registros Digitales Verificables (Protocolo Ordinals · Taproot):
+Certificados e identificadores digitales únicos inscritos en Bitcoin L1 vinculados a documentación, reglas y condiciones de un proyecto específico estructurado mediante su propio SPV.
 
-Guion de 18 diapositivas para presentaciones públicas e institucionales, con contenido genérico y prudente, coherente con el Whitepaper y la Especificación Técnica, sin mencionar proyectos ni series específicas.
 
-### 5. Paquete Jurídico-Comunicacional v3.1
-`NESGESFinance_Paquete_Juridico_Comunicacional_v3_1.docx`
+2.2. Capas del Ecosistema (L1 / L2 y Software)
 
-Compendio de textos legales y de cumplimiento para su publicación en canales digitales:
-- Términos y Condiciones Generales de Uso.
-- Aviso Legal y Delimitación de Responsabilidad.
-- Declaración de Divulgación de Riesgos.
-- Política de Privacidad y Protección de Datos.
-- Política KYC/AML/CFT.
-- Textos de consentimiento para formularios digitales.
 
----
+Capa 1 (Bitcoin Mainnet): Registro inmutable mediante salidas OP_RETURN (Runes) e inscripciones sobre satoshis (Ordinals) bajo Taproot.
 
-## Principios Rectores v3.1
+Capa 2 (Lightning Network & Taproot Assets): Orientación hacia operaciones de baja latencia, microtransacciones y escalabilidad operativa del ecosistema.
 
-- **Transparencia radical:** toda afirmación pública debe ser verificable e identificable como *implementada*, *en desarrollo*, *planificada* o *conceptual*.
-- **Genericidad institucional:** los materiales públicos no deben nombrar proyectos, series o activos específicos (p. ej. Serie A interna); esa información permanece en documentación interna no publicada.
-- **Separación de roles:** la S.A.S. BIC (Ecuador) coordina tecnología; la S.A.S. LLC (New Mexico) actúa como SPV/emisora. Ningún proyecto individual se presenta como propiedad directa de la coordinadora tecnológica.
-- **Sin promesas económicas:** ninguna pieza de comunicación debe insinuar rendimiento, recompra garantizada o naturaleza de valor mobiliario para NGF•BTC•AM.
+Indexación, Exploración y Orquestación: Motores de consulta de red y actividad de cadena (mempool, bloques, tarifas, minería, trazabilidad) junto con módulos de software del ecosistema (NGFSystem, UASI-v5_repo, NESGESFinanceTrust, NESGESFinance-NGF-BTC-AM-project y nesgesfinancemempool.exchange).
 
----
+Custodia Multifirma (Multisig 3/5): Esquema de gobernanza criptográfica de umbral 3 de 5 firmantes autorizados en diseño/preparación para evitar puntos únicos de fallo.
 
-## Estado del Repositorio
 
-| Documento | Versión | Estado |
-|---|---|---|
-| Whitepaper Institucional | v3.1 | Generado |
-| Especificación Técnica NGF•BTC•AM | v3.1 | Generado |
-| Matriz de Alineación GitHub Pages | v3.1 | Generado |
-| Pitch Deck Institucional | v3.1 | Generado |
-| Paquete Jurídico-Comunicacional | v3.1 | Generado |
 
-> **Nota:** Los documentos jurídicos incluidos en este repositorio constituyen borradores institucionales de trabajo. Requieren revisión y validación por la asesoría jurídica correspondiente antes de su publicación definitiva en `NESGESFinance.app` o en cualquier canal oficial.
+3. Gobernanza Corporativa Dual y Marco Jurídico
 
----
+El ecosistema opera mediante una estructura corporativa dual transfronteriza que articula la gestión territorial y el impacto socioambiental con la infraestructura digital y la estructuración internacional:
 
-## Contacto Institucional
 
-- **Correo institucional:** info.nesgesfinance@gmail.com
-- **Alianzas:** info@nesgesfinance.si
-- **Ubicación:** Imbabura – Ibarra, Ecuador
-- **RUC:** 1091799299001
+Atributo	Entidad Ecuador (Impacto y Gestión)	Entidad Estados Unidos (Infraestructura y Estructuración)
+Razón Social	NESGESFINANCE ECOSYSTEM S.A.S. Sociedad de Beneficio e Interés Colectivo	NESGESFinance Ecosystem S.A.S. LLC
+Figura Legal	Sociedad por Acciones Simplificada — Beneficio e Interés Colectivo (B.I.C.)	Domestic Limited Liability Company (NMSA 1978, Chapter 53, Article 19)
+Identificación Registral	RUC: 1091799299001 · Registro SCVS: 232937 · Trámite: 2025.1.98357	Entity ID: 0008086872 · File #: 3168825 (Efectiva: 5 de marzo de 2026)
+Ubicación / Jurisdicción	Ibarra, Imbabura, Ecuador	Estado de Nuevo México, EE. UU. (Oficina principal: Buckeye, AZ)
+Rol en el Ecosistema	Coordinación tecnológica, alianzas locales, consultoría técnica y mandato de impacto social/ambiental (B.I.C.)	Infraestructura digital, tokenización y estructuración/SPVs según corresponda
 
----
 
-© 2025-2026 NESGESFinance Ecosystem S.A.S. BIC / LLC. Todos los derechos reservados.
-*"Y a tu prójimo como a ti mismo" — Tokenización con Propósito.*
+Aislamiento por SPV: Cada proyecto elegible se estructura de forma autónoma mediante su propio Vehículo de Propósito Especial (SPV) con contabilidad y reglas propias, evitando el contagio de riesgos entre proyectos o hacia el activo de utilidad NGF•BTC•AM.
+
+
+
+
+4. Verticales y Ejes de Proyectos
+
+El ecosistema enfoca su marco de estructuración (proceso de 7 fases, desde preevaluación y due diligence hasta operación y reportes) en iniciativas con impacto real y verificable:
+
+
+
+Infraestructura Habitacional y Urbana (NESGESFinance-RedenHousesGlobal): Estructuración y trazabilidad de desarrollos habitacionales y soluciones de vivienda sostenible.
+
+Energía y Sostenibilidad (RedenHousesEnergy / RedenHousesPlasGas): Proyectos de generación energética, eficiencia y sostenibilidad ambiental.
+
+Tecnología, Ejes Productivos y Gobernanza Comunitaria: Infraestructura de datos, trazabilidad on-chain, cadenas productivas y modelos de gobernanza transparente.
+
+
+
+5. Repositorios Clave en la Organización
+
+
+NGFSystem — Gobernanza colegiada, firma de votos, cifrado de documentos y endurecimiento técnico.
+
+UASI-v5_repo — Capa de orquestación empresarial, APIs administrativas, WebSockets e integración CI con NESGESFinanceTrust.
+
+NESGESFinance-NGF-BTC-AM-project — Aplicación web y componentes del ecosistema NGF•BTC•AM.
+
+nesgesfinancemempool.exchange — Explorador de red Bitcoin, mempool y métricas de cadena.
+
+NESGESFinance-RedenHousesGlobal — Vertical de infraestructura habitacional RWA.
+
+RedenHousesEnergy — Vertical de proyectos energéticos RWA.
+
+
+
+6. Canales Oficiales y Divulgación Legal
+
+
+Portal Institucional y Documentación: https://nesgesfinance.org
+
+Explorador y Plataforma Técnica: https://nesgesfinance.tech · https://nesgesfinancemempool.space
+
+Verificación On-Chain: TXID en Mempool.space · Detalle en UniScan
+
+Contacto Institucional: alianzas@nesgesfinance.org · info.nesgesfinance@gmail.com
+
+
+Aviso Legal y de Riesgos: El ecosistema se encuentra en evolución operativa (Fase Alfa). NGF•BTC•AM es un activo técnico de utilidad y acceso dentro del ecosistema: no es un valor negociable (security), no constituye oferta pública de inversión ni asesoría financiera, no otorga derechos económicos automáticos sobre proyectos ni garantiza rentabilidad, recompra o liquidez. Las transacciones en Bitcoin Layer 1 son irreversibles y cada usuario es responsable de la custodia segura de sus claves privadas. La participación en proyectos estructurados mediante SPVs requiere cumplimiento normativo y procesos de verificación (KYC / KYB / AML) aplicables.
+
